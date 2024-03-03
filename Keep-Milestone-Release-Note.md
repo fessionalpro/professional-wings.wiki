@@ -1,1 +1,0 @@
-try [wiki-page-creator-action](https://github.com/Decathlon/wiki-page-creator-action) here
