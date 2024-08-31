@@ -1,0 +1,60 @@
+## ⭐ New Features
+
+- Watching collect to mail [#289](https://github.com/trydofor/professional-wings/issues/289)
+- tinytask redefine miss/beat [#284](https://github.com/trydofor/professional-wings/issues/284)
+- tiny-grow to track data , analyze  grow [#275](https://github.com/trydofor/professional-wings/issues/275)
+- tinymail service refactor [#272](https://github.com/trydofor/professional-wings/issues/272)
+- tinymail use its own scheduler [#271](https://github.com/trydofor/professional-wings/issues/271)
+- tinymail support lazy edit [#270](https://github.com/trydofor/professional-wings/issues/270)
+- prepared method to subclass-init helper [#268](https://github.com/trydofor/professional-wings/issues/268)
+- Prop Resource with optional [#267](https://github.com/trydofor/professional-wings/issues/267)
+- JournalService elapse, alive [#266](https://github.com/trydofor/professional-wings/issues/266)
+- CacheTemplate to programmatic cache [#264](https://github.com/trydofor/professional-wings/issues/264)
+- tinytask runs eval `not` expression [#261](https://github.com/trydofor/professional-wings/issues/261)
+- check TinyTasker uniq propkey [#260](https://github.com/trydofor/professional-wings/issues/260)
+- inspect DatabaseChecker revision [#259](https://github.com/trydofor/professional-wings/issues/259)
+- flywave add bumpingRevision [#258](https://github.com/trydofor/professional-wings/issues/258)
+- scan spring.config.additional-location [#257](https://github.com/trydofor/professional-wings/issues/257)
+- tinytask schema refactor [#256](https://github.com/trydofor/professional-wings/issues/256)
+- TransactionalHelper to manual TX [#255](https://github.com/trydofor/professional-wings/issues/255)
+- timing-beat support cron [#254](https://github.com/trydofor/professional-wings/issues/254)
+- typesugar to get generic class [#253](https://github.com/trydofor/professional-wings/issues/253)
+- add JsonPath to FastJsonHelper, remove TypeReference [#252](https://github.com/trydofor/professional-wings/issues/252)
+- info git/build info at startup [#249](https://github.com/trydofor/professional-wings/issues/249)
+- add jooq supporter dto [#247](https://github.com/trydofor/professional-wings/issues/247)
+- check SpEL in DoubleKill [#243](https://github.com/trydofor/professional-wings/issues/243)
+- jooq pojo setXxxIf for oneline conditional setter [#240](https://github.com/trydofor/professional-wings/issues/240)
+
+## 💥 Breaking Change
+
+- change ApiAuth signature, compatible to session level [#274](https://github.com/trydofor/professional-wings/issues/274)
+- keep silencer simple [#265](https://github.com/trydofor/professional-wings/issues/265)
+- fastjson/jackson compatibility [#251](https://github.com/trydofor/professional-wings/issues/251)
+- MapStruct livetemplate wgme [#242](https://github.com/trydofor/professional-wings/issues/242)
+- move IfNotXxx from EmptySugar to SetterSugar [#239](https://github.com/trydofor/professional-wings/issues/239)
+- LoginSuccessHandler state for oauth [#238](https://github.com/trydofor/professional-wings/issues/238)
+
+## 💎 Enhancements
+
+- opt task/cron time [#288](https://github.com/trydofor/professional-wings/issues/288)
+- suppress warn of common task [#287](https://github.com/trydofor/professional-wings/issues/287)
+- optimize starter, release shell [#286](https://github.com/trydofor/professional-wings/issues/286)
+- executor should shutdown if kill [#283](https://github.com/trydofor/professional-wings/issues/283)
+- tiny/task,grow optimization [#282](https://github.com/trydofor/professional-wings/issues/282)
+- check additional-spring-configuration-metadata.json [#281](https://github.com/trydofor/professional-wings/issues/281)
+- tinymail solidify prop at insert [#280](https://github.com/trydofor/professional-wings/issues/280)
+- disable oss repo in some case [#279](https://github.com/trydofor/professional-wings/issues/279)
+- 1681 Integer display width is deprecated and will be removed in a future release. [#278](https://github.com/trydofor/professional-wings/issues/278)
+- optimise log monitor with stracktrace [#277](https://github.com/trydofor/professional-wings/issues/277)
+- tinymail lazy stop sending [#273](https://github.com/trydofor/professional-wings/issues/273)
+- flywave PROCEDURE for revi [#269](https://github.com/trydofor/professional-wings/issues/269)
+- conf_runtime size and enable [#262](https://github.com/trydofor/professional-wings/issues/262)
+- codestyle and livetemplate [#248](https://github.com/trydofor/professional-wings/issues/248)
+- change wings.ancient to wings-boot [#244](https://github.com/trydofor/professional-wings/issues/244)
+- LogView ignore preview if no keywords [#241](https://github.com/trydofor/professional-wings/issues/241)
+- docker-compose.yml does not exist [#237](https://github.com/trydofor/professional-wings/issues/237)
+- thisLazy pitfall [#236](https://github.com/trydofor/professional-wings/issues/236)
+
+## 📝 Documentation
+
+- priority of `@Order`, Ordered, reorder [#250](https://github.com/trydofor/professional-wings/issues/250)
